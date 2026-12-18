@@ -1,6 +1,6 @@
 [package]
 name = "audio-converter-pro"
-version = "1.0.0"
+version = "1.0.1"
 edition = "2021"
 description = "A fast, native Rust desktop application that extracts and converts any file containing audio to MP3 with parallel batch processing, metadata/artwork preservation, and automated FFmpeg bootstrapping."
 license = "GPL-3.0-only"

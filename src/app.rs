@@ -769,6 +769,9 @@ fn apply_theme(ctx: &egui::Context, dark: bool) {
     } else {
         ctx.set_visuals(egui::Visuals::light());
     }
+    ctx.style_mut(|s| {
+        s.interaction.selectable_labels = false;
+    });
 }
 
 fn settings_file() -> Option<PathBuf> {
