@@ -214,6 +214,13 @@ where
 
 pub fn launch_installer_and_exit(installer_path: &str) -> Result<(), String> {
     Command::new(installer_path)
+        .args([
+            "/VERYSILENT",
+            "/SUPPRESSMSGBOXES",
+            "/NORESTART",
+            "/CLOSEAPPLICATIONS",
+            "/SP-",
+        ])
         .spawn()
         .map_err(|e| format!("Failed to launch installer: {e}"))?;
     std::process::exit(0);
